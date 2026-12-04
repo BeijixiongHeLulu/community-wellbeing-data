@@ -6,8 +6,8 @@
 - `community_group`: `high-support` or `low-support`.
 - `positive_affect`: mean positive-affect score from the reported MUNSH scoring.
 - `negative_affect`: mean negative-affect score from the reported MUNSH scoring.
-- `life_satisfaction`: mean life-satisfaction score used in the manuscript.
-- `belonging`: relatedness/belonging mean score used in the manuscript.
+- `life_satisfaction`: mean life-satisfaction score.
+- `belonging`: relatedness/belonging mean score.
 - `resident_experience_composite`: equal-weight mean of sample z scores for positive affect, reversed negative affect, life satisfaction, and belonging (original N=62 sample SD, `ddof=1`; retained without restandardizing the shared subset).
 
 ## IAT behavior

@@ -8,10 +8,10 @@ The repository contains only de-identified, processed data that directly enter t
 
 ## Contents
 
-- `data/questionnaire/questionnaire_analysis_ready.csv`: 57 participants (29 high-support, 28 low-support), four scale scores and the resident well-being composite used in manuscript Table 5.
-- `data/behavior/iat_subject_analysis_ready.csv`: 57 participants (27 high-support, 30 low-support), the five subject-level IAT outcomes used in manuscript Table 6, plus non-identifying response-count/QC summaries.
+- `data/questionnaire/questionnaire_analysis_ready.csv`: 57 participants (29 high-support, 28 low-support), four scale scores and the resident well-being composite.
+- `data/behavior/iat_subject_analysis_ready.csv`: 57 participants (27 high-support, 30 low-support), five subject-level IAT outcomes, plus non-identifying response-count/QC summaries.
 - `data/erp/erp_subject_cell_analysis_ready.csv`: 55 participants (25 high-support, 30 low-support), four locked ERP endpoints × four within-subject conditions = 880 rows, used in the final 2 × 2 × 2 mixed models.
-- `results/`: original full-sample questionnaire/IAT group comparisons and frozen ERP fixed-effect, gate-released follow-up, and model-metric outputs supporting manuscript Table 7 and Supplementary Table S2.
+- `results/`: original full-sample questionnaire/IAT group comparisons and frozen ERP fixed-effect, gate-released follow-up, and model-metric outputs.
 - `config/erp_endpoints.csv`: locked time windows, electrode sets, and factor definitions.
 - `docs/data_dictionary.md`: variable-level definitions.
 - `docs/provenance.md`: source binding, privacy decisions, and known limitations.
